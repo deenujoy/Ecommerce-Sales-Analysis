@@ -2,8 +2,7 @@
 
 An interactive Excel dashboard that summarizes ecommerce sales performance across **payment modes, regions, and stores**, with slicers to filter by **year** and **product category**.
 
-![Dashboard Preview](images/dashboard.png)
-
+![Dashboard Preview](dashboard.png)
 ---
 
 ## 📌 Project Overview
